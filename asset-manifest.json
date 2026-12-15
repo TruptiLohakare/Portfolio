@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/trupti-portfolio/static/css/main.80f80ecb.css",
+    "main.js": "/trupti-portfolio/static/js/main.40be80ea.js",
+    "static/media/Trupti_Lohakare_Resume.pdf": "/trupti-portfolio/static/media/Trupti_Lohakare_Resume.ead253a99d6315bb09a3.pdf",
+    "static/media/photo.jpg": "/trupti-portfolio/static/media/photo.a30224bb9c6ac880f4b7.jpg",
+    "static/media/mmcoe.jpg": "/trupti-portfolio/static/media/mmcoe.465cb595abbddb79c97e.jpg",
+    "static/media/hsc.jpg": "/trupti-portfolio/static/media/hsc.6199409f26c0d6259b8d.jpg",
+    "static/media/ssc.jpg": "/trupti-portfolio/static/media/ssc.affe905f6400a6c928d4.jpg",
+    "index.html": "/trupti-portfolio/index.html",
+    "main.80f80ecb.css.map": "/trupti-portfolio/static/css/main.80f80ecb.css.map",
+    "main.40be80ea.js.map": "/trupti-portfolio/static/js/main.40be80ea.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.80f80ecb.css",
+    "static/js/main.40be80ea.js"
+  ]
+}
